@@ -268,6 +268,10 @@ For idempotent creates, use `--idempotency-key <key>`.
 
 ### Blocks and children
 
+For nested writes, follow [append block examples](references/append-blocks.md).
+Place children beside type, include rich_text item types and omit code.color
+and divider.color. Use canonical JSON even when the installed CLI is old.
+
 For `block append`, follow the [keyed append examples](references/collaboration.md).
 Choose one route before the first write. An ambiguous response is never a reason
 to switch tools and repeat the write.
